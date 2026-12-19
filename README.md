@@ -39,7 +39,7 @@ Lancer l'interface web (Streamlit) :
 uv run streamlit run src/rag_assistant/app/main.py
 ```
 
-Puis ouvrir <http://localhost:8501> pour la discussion, ou <http://localhost:8501/admin> pour
+Puis ouvrir [http://localhost:8501](http://localhost:8501) pour la discussion, ou [http://localhost:8501/admin](http://localhost:8501/admin) pour
 l'administration (mot de passe `ADMIN_PASSWORD`, à définir dans `.env`).
 
 Les questions, les avis et le cache des réponses fréquentes sont enregistrés dans

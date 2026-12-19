@@ -6,6 +6,7 @@
 # une autre filière (café, karité...) = un autre namespace, sans toucher au code.
 filiere: cacao
 
+
 llm:
   provider: anthropic
   # Étape 11 (décision D15) : Haiku 5.5 rédige les réponses. Sur les 71 questions de test, il
@@ -16,7 +17,7 @@ llm:
   # Claude 5.5 refuse le paramètre temperature (erreur 400) : on règle l'effort à la place.
   # low = réponse rapide, sans réflexion préalable (medium n'apporte rien de mesurable, D15)
   effort: low
-  max_tokens: 1024
+  max_tokens: 1024  # 
 
 embeddings:
   provider: voyageai
